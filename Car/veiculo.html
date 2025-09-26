@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiat Cronos 1.3 Drive - GarimpaCarros</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        .tab-button.active {
+            border-color: #2563eb; /* blue-600 */
+            color: #2563eb;
+            background-color: #eff6ff; /* blue-50 */
+        }
+        .tab-panel.hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-blue-600">GarimpaCarros</a>
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="#" class="text-gray-600 hover:text-blue-600">Entrar</a>
+                <a href="#" class="text-gray-600 hover:text-blue-600">Cadastrar</a>
+            </div>
+            <a href="#" class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-2 px-5 rounded-lg transition duration-300 shadow-sm">
+                Anuncie Grátis
+            </a>
+        </div>
+    </nav>
+
+    <main class="container mx-auto p-4 md:p-8 mt-8">
+        <div class="bg-white p-6 md:p-8 rounded-2xl shadow-xl">
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12">
+                
+                <div class="lg:col-span-3">
+                    <div class="mb-4">
+                        <img id="main-image" src="https://images.pexels.com/photos/1638459/pexels-photo-1638459.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Fiat Cronos - Vista Frontal" class="w-full h-auto rounded-xl shadow-lg object-cover aspect-video">
+                    </div>
+                    <div class="grid grid-cols-5 gap-3">
+                        <img src="https://images.pexels.com/photos/1638459/pexels-photo-1638459.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Thumbnail 1" class="thumbnail w-full rounded-lg cursor-pointer border-2 border-blue-500 hover:opacity-80 transition aspect-video object-cover">
+                        <img src="https://img.freepik.com/fotos-gratis/vista-traseira-de-um-carro-vermelho-esporte-generico_114579-5034.jpg?w=996" alt="Thumbnail 2" class="thumbnail w-full rounded-lg cursor-pointer border-2 border-transparent hover:opacity-80 transition aspect-video object-cover">
+                        <img src="https://img.freepik.com/fotos-gratis/interior-de-carro-de-luxo-com-assentos-de-couro-marrom_114579-1144.jpg?w=996" alt="Thumbnail 3" class="thumbnail w-full rounded-lg cursor-pointer border-2 border-transparent hover:opacity-80 transition aspect-video object-cover">
+                        <img src="https://img.freepik.com/fotos-gratis/painel-do-carro-com-volante-e-velocimetro_114579-1309.jpg?w=996" alt="Thumbnail 4" class="thumbnail w-full rounded-lg cursor-pointer border-2 border-transparent hover:opacity-80 transition aspect-video object-cover">
+                        <img src="https://img.freepik.com/fotos-gratis/roda-de-carro-com-pneu-novo-e-brilhante_114579-1310.jpg?w=996" alt="Thumbnail 5" class="thumbnail w-full rounded-lg cursor-pointer border-2 border-transparent hover:opacity-80 transition aspect-video object-cover">
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2 flex flex-col">
+                    <h1 class="text-4xl font-extrabold text-slate-800">Fiat Cronos 1.3 Drive</h1>
+                    <p class="text-slate-500 font-light mt-2 text-lg">O sedan completo para sua família</p>
+                    
+                    <div class="flex justify-between items-center my-6">
+                        <div>
+                            <p class="text-sm text-slate-500">Preço</p>
+                            <p class="text-5xl font-extrabold text-blue-600">R$ 78.900</p>
+                        </div>
+                        <div class="bg-green-50 text-green-800 font-bold p-3 rounded-lg border border-green-200 text-center text-sm">
+                            <i class="fas fa-arrow-down mr-1"></i> 8% Abaixo da FIPE
+                        </div>
+                    </div>
+                    
+                    <div class="bg-slate-50 p-5 rounded-lg border border-slate-200">
+                        <h3 class="font-bold text-slate-800 text-lg mb-4">Informações do Anunciante</h3>
+
+                        <div class="flex items-center">
+                            <img src="https://img.freepik.com/fotos-gratis/empresario-de-terno-sorrindo-para-a-camera_1303-12620.jpg?w=740" alt="Foto do Vendedor" class="w-16 h-16 rounded-full mr-4 border border-slate-200">
+                            <div>
+                                <h4 class="font-bold text-slate-800 text-lg">Carlos Alberto</h4>
+                                <div class="inline-flex items-center text-xs font-semibold bg-green-100 text-green-700 rounded-full px-2 py-0.5 mt-1">
+                                    <i class="fas fa-shield-alt mr-1"></i>
+                                    Vendedor Verificado
+                                </div>
+                            </div>
+                        </div>
+                        <div class="space-y-3 text-sm text-slate-600 mt-4">
+                            <div class="flex items-center">
+                                <i class="fas fa-calendar-check w-5 text-center mr-2 text-slate-400"></i>
+                                Membro desde 2024
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-map-marker-alt w-5 text-center mr-2 text-slate-400"></i>
+                                São Paulo, SP
+                            </div>
+                        </div>
+
+                        </div>
+
+                    <div class="mt-auto pt-6">
+                         <a href="#" class="w-full flex items-center justify-center p-4 bg-green-500 text-white text-xl font-bold rounded-lg hover:bg-green-600 transition duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                             <i class="fab fa-whatsapp mr-3 text-2xl"></i> Chamar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-200 mt-10 pt-8">
+                <div class="mb-6 flex space-x-2 border-b border-slate-200">
+                    <button class="tab-button active font-semibold py-3 px-5 border-b-2 transition" data-tab="raio-x">Raio-X do Veículo</button>
+                    <button class="tab-button font-semibold py-3 px-5 border-b-2 border-transparent text-slate-500 hover:text-slate-800 transition" data-tab="descricao">Descrição</button>
+                    <button class="tab-button font-semibold py-3 px-5 border-b-2 border-transparent text-slate-500 hover:text-slate-800 transition" data-tab="ficha-tecnica">Ficha Técnica</button>
+                    <button class="tab-button font-semibold py-3 px-5 border-b-2 border-transparent text-slate-500 hover:text-slate-800 transition" data-tab="opcionais">Opcionais</button>
+                </div>
+
+                <div id="raio-x" class="tab-panel">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-4 max-w-4xl text-sm">
+                        <div class="flex justify-between py-3 border-b border-slate-100">
+                            <span class="text-slate-500 flex items-center"><i class="fas fa-tachometer-alt w-6 text-center mr-2"></i>Quilometragem</span>
+                            <strong class="text-slate-700">25.000 km</strong>
+                        </div>
+                        <div class="flex justify-between py-3 border-b border-slate-100">
+                            <span class="text-slate-500 flex items-center"><i class="fas fa-calendar-alt w-6 text-center mr-2"></i>Ano/Modelo</span>
+                            <strong class="text-slate-700">2022/2022</strong>
+                        </div>
+                         <div class="flex justify-between py-3 border-b border-slate-100">
+                            <span class="text-slate-500 flex items-center"><i class="fas fa-file-invoice-dollar w-6 text-center mr-2 text-green-500"></i>Multas e Débitos</span>
+                            <strong class="text-green-600 font-semibold">Quitado</strong>
+                        </div>
+                        <div class="flex justify-between py-3 border-b border-slate-100">
+                            <span class="text-slate-500 flex items-center"><i class="fas fa-tools w-6 text-center mr-2 text-green-500"></i>Manutenção</span>
+                            <strong class="text-green-600 font-semibold">Revisões em dia</strong>
+                        </div>
+                         <div class="flex justify-between py-3 border-b border-slate-100">
+                            <span class="text-slate-500 flex items-center"><i class="fas fa-user-check w-6 text-center mr-2"></i>Proprietário</span>
+                            <strong class="text-slate-700">Único Dono</strong>
+                        </div>
+                        <div class="flex justify-between py-3 border-b border-slate-100">
+                            <span class="text-slate-500 flex items-center"><i class="fas fa-id-card w-6 text-center mr-2"></i>Placa Final</span>
+                            <strong class="text-slate-700">8</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="descricao" class="tab-panel hidden">
+                    <p class="text-slate-600 leading-relaxed max-w-4xl">
+                        Veículo em excelente estado de conservação, único dono e com todas as revisões feitas na concessionária. Carro de não-fumante, utilizado apenas para trajetos urbanos. Pneus novos, documentação em dia e sem nenhum detalhe a ser feito. Acompanha manual e chave reserva. Motivo da venda: investimento.
+                    </p>
+                </div>
+                
+                <div id="ficha-tecnica" class="tab-panel hidden">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-4 max-w-4xl">
+                        <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">Motor</span><strong class="text-slate-700">1.3 Firefly</strong></div>
+                        <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">Potência (Etanol)</span><strong class="text-slate-700">109 cv</strong></div>
+                        <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">Torque (Etanol)</span><strong class="text-slate-700">14,2 kgfm</strong></div>
+                        <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">Câmbio</span><strong class="text-slate-700">Manual 5 marchas</strong></div>
+                        <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">Direção</span><strong class="text-slate-700">Elétrica</strong></div>
+                        <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">Combustível</span><strong class="text-slate-700">Flex</strong></div>
+                        <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">Porta-malas</span><strong class="text-slate-700">525 litros</strong></div>
+                        <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">Cor</span><strong class="text-slate-700">Prata Bari</strong></div>
+                        <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">Consumo Urbano</span><strong class="text-slate-700">9,6 km/l (E)</strong></div>
+                        <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">Consumo Rodoviário</span><strong class="text-slate-700">11,3 km/l (E)</strong></div>
+                    </div>
+                </div>
+
+                <div id="opcionais" class="tab-panel hidden">
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800 mb-4">Segurança</h3>
+                            <ul class="space-y-3 text-slate-700">
+                                <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Freios ABS</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Airbags frontais</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Alarme antifurto</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Monitoramento de pressão dos pneus</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800 mb-4">Conforto</h3>
+                            <ul class="space-y-3 text-slate-700">
+                                <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Ar-condicionado</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Direção elétrica</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Vidros elétricos dianteiros</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Travas elétricas</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Volante com ajuste de altura</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800 mb-4">Tecnologia</h3>
+                            <ul class="space-y-3 text-slate-700">
+                                <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Multimídia Uconnect 7"</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Conexão Bluetooth e USB</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Computador de bordo</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Sensor de estacionamento traseiro</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Rodas de liga leve 15"</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+
+    </main>
+
+    <footer class="bg-slate-800 text-slate-400 mt-12">
+        <div class="container mx-auto px-4 py-6 text-center">
+            <p>&copy; 2025 GarimpaCarros. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Lógica da galeria de imagens
+            const mainImage = document.getElementById('main-image');
+            const thumbnails = document.querySelectorAll('.thumbnail');
+
+            thumbnails.forEach(thumbnail => {
+                thumbnail.addEventListener('click', function() {
+                    mainImage.src = this.src;
+                    thumbnails.forEach(thumb => {
+                        thumb.classList.remove('border-blue-500');
+                        thumb.classList.add('border-transparent');
+                    });
+                    this.classList.remove('border-transparent');
+                    this.classList.add('border-blue-500');
+                });
+            });
+
+            // Lógica do sistema de abas
+            const tabButtons = document.querySelectorAll('.tab-button');
+            const tabPanels = document.querySelectorAll('.tab-panel');
+
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    const targetTab = this.getAttribute('data-tab');
+                    tabPanels.forEach(panel => {
+                        if (panel.id === targetTab) {
+                            panel.classList.remove('hidden');
+                        } else {
+                            panel.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

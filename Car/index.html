@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GarimpaCarros - Seu próximo carro está aqui</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body class="bg-gray-100">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-blue-600">🚗 GarimpaCarros</a>
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="#" class="text-gray-600 hover:text-blue-600">Entrar</a>
+                <a href="#" class="text-gray-600 hover:text-blue-600">Cadastrar</a>
+            </div>
+            <a href="#" class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-2 px-5 rounded-lg transition duration-300 shadow-sm">
+                Anuncie Grátis
+            </a>
+        </div>
+    </nav>
+
+    <main class="container mx-auto p-4 md:p-6">
+        <section class="bg-white p-6 rounded-lg shadow-md mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Encontre seu próximo carro</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <input type="text" placeholder="Qual cidade?" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <select class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option value="">Qualquer Ano</option>
+                    <option value="2025">2025</option>
+                    <option value="2024">2024</option>
+                    <option value="2023">2023</option>
+                </select>
+                <input type="number" placeholder="Preço até R$" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <button class="w-full p-3 bg-blue-600 text-white font-bold rounded-md hover:bg-blue-700 transition duration-300">
+                    <i class="fas fa-search mr-2"></i>Buscar
+                </button>
+            </div>
+        </section>
+
+        <section>
+            <div id="car-listings" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                </div>
+        </section>
+    </main>
+
+    <section class="bg-blue-600 text-white mt-12">
+        <div class="container mx-auto px-4 py-16 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Quer vender seu carro sem complicação?</h2>
+            <p class="max-w-2xl mx-auto mb-8 text-blue-100">Anuncie gratuitamente no GarimpaCarros e receba contato direto de compradores sérios pelo WhatsApp.</p>
+            <a href="#" class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-3 px-8 rounded-lg transition duration-300 text-lg shadow-lg">
+                Anunciar meu carro agora
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-gray-400">
+        <div class="container mx-auto px-4 py-6 text-center">
+            <p>&copy; 2025 GarimpaCarros. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            carregarAnuncios();
+        });
+
+        // Nossos carros de teste (sem dados da FIPE)
+        const carrosParaVenda = [
+            {
+                ano: 2022,
+                titulo: 'Fiat Cronos 1.3 Drive',
+                km: 25000,
+                cidade: 'São Paulo, SP',
+                precoVenda: 78900.00,
+                imagemUrl: 'https://images.pexels.com/photos/1638459/pexels-photo-1638459.jpeg?auto=compress&cs=tinysrgb&w=600'
+            },
+            {
+                ano: 2023,
+                titulo: 'Hyundai HB20 Comfort',
+                km: 12000,
+                cidade: 'Rio de Janeiro, RJ',
+                precoVenda: 85500.00,
+                imagemUrl: 'https://images.pexels.com/photos/1592384/pexels-photo-1592384.jpeg?auto=compress&cs=tinysrgb&w=600'
+            },
+            {
+                ano: 2023,
+                titulo: 'Volkswagen Nivus Highline',
+                km: 15000,
+                cidade: 'Curitiba, PR',
+                precoVenda: 128990.00,
+                imagemUrl: 'https://images.pexels.com/photos/18413123/pexels-photo-18413123/free-photo-of-carro-veiculo-automotivo-volkswagen.jpeg?auto=compress&cs=tinysrgb&w=600'
+            },
+            {
+                ano: 2024,
+                titulo: 'Chevrolet Onix Plus Turbo',
+                km: 5000,
+                cidade: 'Belo Horizonte, MG',
+                precoVenda: 92300.00,
+                imagemUrl: 'https://images.pexels.com/photos/17693994/pexels-photo-17693994/free-photo-of-chevrolet-onix-plus-estacionado-na-rua.jpeg?auto=compress&cs=tinysrgb&w=600'
+            }
+        ];
+
+        function carregarAnuncios() {
+            const listingsContainer = document.getElementById('car-listings');
+            listingsContainer.innerHTML = ''; // Limpa a mensagem de "carregando"
+            let cardsHtml = '';
+
+            for (const carro of carrosParaVenda) {
+                // Monta o HTML do card para cada carro
+                cardsHtml += `
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col transform hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                        <div class="relative">
+                            <img src="${carro.imagemUrl}" alt="${carro.titulo}" class="w-full h-48 object-cover">
+                        </div>
+                        <div class="p-4 flex flex-col flex-grow">
+                            <h3 class="text-lg font-bold text-gray-900">${carro.titulo}</h3>
+                            <p class="text-sm text-gray-600 mb-2">${carro.ano} | ${carro.km.toLocaleString('pt-BR')} km</p>
+                            <p class="text-sm text-gray-500 mb-4"><i class="fas fa-map-marker-alt mr-1"></i> ${carro.cidade}</p>
+                            
+                            <div class="flex-grow"></div> 
+
+                            <p class="text-2xl font-extrabold text-gray-900 mb-4">${carro.precoVenda.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })}</p>
+                            
+                            <div class="mt-auto">
+                               <a href="#" class="w-full flex items-center justify-center p-3 bg-green-500 text-white font-bold rounded-md hover:bg-green-600 transition duration-300">
+                                   <i class="fab fa-whatsapp mr-2 text-lg"></i> Chamar no WhatsApp
+                               </a>
+                            </div>
+                        </div>
+                    </div>`;
+            }
+            listingsContainer.innerHTML = cardsHtml;
+        }
+    </script>
+</body>
+</html>
